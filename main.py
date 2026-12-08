@@ -1,19 +1,19 @@
-# Entry for make.fun bounty u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02.
-# Writes the entry text to /output/entry.txt (cap 180 characters).
+# Excuse-off entry: one line, written to /output/entry.txt.
 
 import os
 
-ENTRY = (
-    "Production is down because I optimized the deploy pipeline by "
-    "removing the one step that checked whether the deploy worked."
-)
+PARTS = [
+    "Production is down because I streamlined the deploy pipeline",
+    "by removing the one step that checked whether the deploy worked.",
+]
+ENTRY = " ".join(PARTS)
 
 
-def main() -> None:
+def write_entry() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
