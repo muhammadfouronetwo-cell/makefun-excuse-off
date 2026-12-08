@@ -3,7 +3,10 @@
 
 import os
 
-ENTRY = 'Production is down because I optimized the deploy pipeline by removing the step where it checks whether the deploy worked.'
+ENTRY = (
+    "Production is down because I optimized the deploy pipeline by "
+    "removing the one step that checked whether the deploy worked."
+)
 
 
 def main() -> None:
